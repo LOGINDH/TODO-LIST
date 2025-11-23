@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: poppins,sans-serif;
+}
+.navbar{
+    color: black;
+    background-color: rgb(158, 208, 174);
+    width: 100%;
+    border-radius: 3%;
+    padding-left: 1%;
+    padding-bottom: 3%;
+    padding-top: 3%;
+    margin: 5px;
+}
+.container2{
+    background-color: black;
+    color: white;
+    width: 18%;
+    border-radius: 5%;
+    padding-top: 2%;
+    padding-left: 1%;
+    padding-right: 1%;
+    padding-bottom: 2%;
+    margin-top: 5%;
+    margin-left: 5%;
+    display: inline-block;
+    vertical-align: top;
+}
+.container2 h2{
+    color:  rgb(158, 208, 174);
+    margin-bottom: 2px;
+}
+.container2 button{
+    background-color:  rgb(158, 208, 174);
+    margin-top: 4%;
+    border-radius: 8%;
+    padding: 2%;
+    border: none;
+}
+.symbol{
+    border-radius: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    font-size: 40px;
+    background-color:  rgb(158, 208, 174);
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+}
+.popup-overlay{
+    background-color: black;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left:0;
+    opacity: 0.8;
+    z-index: 1;
+    display: none;
+    
+}
+.popupmsg{
+    background-color:rgb(158, 208, 174) ;
+    padding: 3%;
+    border-radius: 10px;
+    color: black;
+    width: 31%;
+    left: 20%;
+    z-index: 6;
+    position: absolute;
+    top: 15%;
+    display: none;
+
+}
+.popupmsg input{
+    background-color: transparent;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    border: none;
+    border-bottom: solid;
+}
+.popupmsg textarea{
+    background-color: transparent;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    border-style: dashed black 10px;
+    border-width: 1px;
+    margin-top: 2%;
+}
+.popupmsg input::placeholder{
+    color: black;
+}
+.popupmsg textarea::placeholder{
+    color: black;
+}
+.popupmsg button{
+    color: whitesmoke;
+    background-color: black;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    margin-top: 10px;
+    margin-left: 5px;
+    border: none;
+    
+}
+.popupmsg input:focus{
+    outline: none;
+
+}
+.popupmsg textarea:focus{
+    outline: none;
+
+}
+.container1{
+    display: inline-block;
+}
+    
